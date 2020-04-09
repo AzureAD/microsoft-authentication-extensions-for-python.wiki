@@ -1,0 +1,3 @@
+Locking is based of the [Portalocker](https://github.com/WoLpH/portalocker) library.
+
+This page documents the behavior when a process tries to acquire a lock which is currently held by other process. Library uses the default timeout of 5 secs which is a default Portalocker setting. Interval for trying to get the lock is 0.25 secs which is also a default Portalocker setting. If a process can not acquire a lock before the timeout a Lock exception will be thrown by the underlying portalocker library.
